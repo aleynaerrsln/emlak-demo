@@ -1,0 +1,65 @@
+/* ==========================================================
+   TASARIM TOKENLARI — renk, tipografi, boşluk, hareket
+   Tema: açık fildişi zemin · derin zümrüt · pirinç vurgu
+   ========================================================== */
+:root {
+  /* Zemin & yüzeyler */
+  --c-bg: #f7f3ec;
+  --c-bg-2: #efe8dc;
+  --c-surface: #fffdf9;
+  --c-line: #e3dacb;
+  --c-line-2: #d4c8b4;
+
+  /* Metin */
+  --c-ink: #15241f;
+  --c-ink-2: #4b5a54;
+  --c-ink-3: #8a938e;
+
+  /* Marka */
+  --c-primary: #1d3b32;
+  --c-primary-2: #2c5446;
+  --c-primary-ink: #f4efe6;
+  --c-accent: #b08a52;
+  --c-accent-2: #c9a774;
+  --c-accent-soft: #f1e6d2;
+
+  /* Durum */
+  --c-success: #2f7a55;
+  --c-danger: #b4533c;
+
+  /* Tipografi */
+  --f-display: "Fraunces", "Times New Roman", serif;
+  --f-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --fs-h3: clamp(1.5rem, 1.2rem + 1.2vw, 2.1rem);
+  --fs-h2: clamp(2.2rem, 1.5rem + 2.8vw, 4rem);
+  --fs-h1: clamp(2.9rem, 1.6rem + 5.2vw, 6.4rem);
+
+  /* Boşluk & ölçü */
+  --container: 1320px;
+  --gutter: clamp(1.25rem, 0.6rem + 2.6vw, 3rem);
+  --section-y: clamp(5rem, 3rem + 7vw, 9.5rem);
+
+  --r-sm: 10px;
+  --r-md: 18px;
+  --r-lg: 28px;
+  --r-arch: 999px 999px 28px 28px;
+
+  --shadow-sm: 0 2px 10px rgba(21, 36, 31, 0.06);
+  --shadow-md: 0 18px 40px -18px rgba(21, 36, 31, 0.22);
+  --shadow-lg: 0 40px 80px -30px rgba(21, 36, 31, 0.35);
+
+  /* Hareket */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --t-fast: 0.25s;
+  --t-med: 0.6s;
+  --t-slow: 1.1s;
+
+  --header-h: 84px;
+}

@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velora Gayrimenkul — Yaşamın yeni adresi</title>
+  <meta name="description" content="İstanbul'un seçkin bölgelerinde satılık ve kiralık villa, rezidans ve daireler. Online yer gösterme randevusu, ücretsiz değerleme ve kredi hesaplama." />
+  <meta name="theme-color" content="#1d3b32" />
+  <script>document.documentElement.classList.add("js");</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..500,0..100;1,9..144,300..500,0..100&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+</head>
+<body class="is-locked">
+
+  <!-- İkon kütüphanesi -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-logo" viewBox="0 0 34 40"><path d="M2 39V17C2 8.7 8.7 2 17 2s15 6.7 15 15v22" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M10 39V19.5c0-3.9 3.1-7 7-7s7 3.1 7 7V39" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M0 39h34" stroke="currentColor" stroke-width="2.2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 3.5 5.6 1.5 1.5 0 0 1 5 4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 10h17M8 3v4m8-4v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 15h18M3 18v2m18-2v2M6 9V6h5v3m2 0V6h5v3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-area" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9.2-9.3C1.6 7.3 3.9 4 7.3 4c2 0 3.6 1.1 4.7 2.7C13.1 5.1 14.7 4 16.7 4c3.4 0 5.7 3.3 4.5 6.7C19.5 15.4 12 20 12 20Z"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="9" cy="10" r="1.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4 17 5-4 4 3 3-2 4 3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.6 6 6.4.6-4.9 4.3 1.5 6.3L12 17l-5.6 3.2 1.5-6.3L3 9.6 9.4 9 12 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16V11l2-5h10l2 5v5M3 16h18v3H3zM5 11h14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></symbol>
+  </svg>
+
+  <!-- Açılış animasyonu -->
+  <div class="preloader" data-preloader>
+    <div class="preloader__inner">
+      <svg class="preloader__mark" viewBox="0 0 34 40"><path d="M2 39V17C2 8.7 8.7 2 17 2s15 6.7 15 15v22" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 39V19.5c0-3.9 3.1-7 7-7s7 3.1 7 7V39" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <div class="preloader__word"><span data-brand-name>Velora</span></div>
+      <div class="preloader__bar"><i></i></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="Ana sayfa">
+        <svg class="logo__mark"><use href="#i-logo"/></svg>
+        <span class="logo__text"><span class="logo__name" data-brand-name>Velora</span><span class="logo__suffix" data-brand-suffix>Gayrimenkul</span></span>
+      </a>
+      <nav class="nav" aria-label="Ana menü">
+        <a href="#portfoy">Portföy</a>
+        <a href="#bolgeler">Bölgeler</a>
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#kredi">Kredi Hesapla</a>
+        <a href="#ekip">Ekibimiz</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <div class="header__actions">
+        <a class="header__phone" data-phone-link href="#"><svg><use href="#i-phone"/></svg><span data-phone></span></a>
+        <a href="#randevu" class="btn btn--sm">Randevu Al</a>
+        <button class="burger" data-burger aria-label="Menüyü aç"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" data-mobile-menu>
+    <a href="#portfoy">Portföy</a>
+    <a href="#bolgeler">Bölgeler</a>
+    <a href="#hizmetler">Hizmetler</a>
+    <a href="#randevu">Randevu Al</a>
+    <a href="#iletisim">İletişim</a>
+    <div class="mobile-menu__foot" data-phone></div>
+  </div>
+
+  <main id="top">
+    <!-- 1. HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__copy">
+            <span class="eyebrow" data-reveal>İstanbul · Seçkin Konutlar</span>
+            <h1 class="display h1 hero__title" data-split>Bir ev değil,<br>hayatınızın <em>yeni</em><br>bölümü.</h1>
+            <p class="lead" data-reveal style="--d:.5s">Boğaz'a nazır villalardan şehrin kalbindeki rezidanslara; yalnızca seçtiğimiz mülkleri, size özel bir deneyimle sunuyoruz.</p>
+            <div class="hero__cta" data-reveal style="--d:.65s">
+              <a href="#portfoy" class="btn">Portföyü Keşfet <svg><use href="#i-arrow"/></svg></a>
+              <a href="#randevu" class="btn btn--ghost">Yer Gösterimi Planla</a>
+            </div>
+            <div class="hero__proof" data-reveal style="--d:.8s">
+              <div class="avatars" data-avatars></div>
+              <div><span class="stars">★★★★★</span><strong>1.240+ mutlu aile</strong><span>Google'da 4.9 / 5 puan</span></div>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero__frame media" data-reveal="clip" style="--d:.2s" data-hero-slides></div>
+            <div class="hero__float hero__float--badge" data-reveal="fade" style="--d:1.2s">
+              <b data-years>17</b><span class="hero__badge-label">Yıllık<br>tecrübe</span>
+            </div>
+            <div class="hero__float hero__float--listing" data-reveal="fade" style="--d:1.35s" data-hero-feature></div>
+            <div class="hero__dots" data-hero-dots></div>
+          </div>
+        </div>
+
+        <!-- Arama -->
+        <form class="search" data-search data-reveal style="--d:1s" autocomplete="off">
+          <div class="chips" data-chips="search">
+            <span class="chips__pill"></span>
+            <button type="button" class="chip is-active" data-value="satilik">Satılık</button>
+            <button type="button" class="chip" data-value="kiralik">Kiralık</button>
+          </div>
+          <div class="field">
+            <label for="s-district">Konum</label>
+            <select id="s-district" class="select" name="district" data-district-options><option value="">Tüm bölgeler</option></select>
+          </div>
+          <div class="field">
+            <label for="s-cat">Mülk tipi</label>
+            <select id="s-cat" class="select" name="category">
+              <option value="">Tümü</option><option>Villa</option><option>Rezidans</option><option>Daire</option><option>Müstakil</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="s-rooms">Oda sayısı</label>
+            <select id="s-rooms" class="select" name="rooms">
+              <option value="">Fark etmez</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option><option value="5">5+</option>
+            </select>
+          </div>
+          <button class="btn" type="submit">Ara <svg><use href="#i-arrow"/></svg></button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 2. MARQUEE -->
+    <div class="marquee" aria-hidden="true"><div class="marquee__track" data-marquee></div></div>
+
+    <!-- 3. PORTFÖY -->
+    <section class="section listings" id="portfoy">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Seçkin Portföy</span>
+            <h2 class="display h2" data-split>Öne çıkan<br><em>ilanlar</em></h2>
+          </div>
+          <div class="chips" data-chips="listings" data-reveal>
+            <span class="chips__pill"></span>
+            <button type="button" class="chip is-active" data-value="all">Tümü</button>
+            <button type="button" class="chip" data-value="satilik">Satılık</button>
+            <button type="button" class="chip" data-value="kiralik">Kiralık</button>
+            <button type="button" class="chip" data-value="fav">Favoriler <span data-fav-count></span></button>
+          </div>
+        </div>
+        <div class="listings__grid" data-listings></div>
+        <div class="listings__more" data-reveal>
+          <a href="#randevu" class="link-arrow">Aradığınızı bulamadınız mı? Size özel arayalım <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HAKKIMIZDA -->
+    <section class="section about">
+      <div class="container about__grid">
+        <div class="about__visual">
+          <div class="about__img-a media" data-reveal="clip" data-parallax="-0.06"><img data-img="1600210492486-724fe5c67fb0" alt="Aydınlık salon" loading="lazy"></div>
+          <div class="about__img-b media" data-reveal="clip" style="--d:.25s" data-parallax="0.08"><img data-img="1600573472550-8090b5e0745e" alt="Cam cepheli yaşam alanı" loading="lazy"></div>
+          <div class="about__seal" data-reveal="fade" style="--d:.5s">
+            <svg viewBox="0 0 132 132"><defs><path id="circ" d="M66 66m-52 0a52 52 0 1 1 104 0a52 52 0 1 1-104 0"/></defs><text><textPath href="#circ" textLength="318" lengthAdjust="spacing">Güven · Şeffaflık · Tutku · Butik Danışmanlık ·</textPath></text></svg>
+            <b data-founded>2009<small>KURULUŞ</small></b>
+          </div>
+        </div>
+        <div class="about__text">
+          <span class="eyebrow" data-reveal>Hakkımızda</span>
+          <h2 class="display h2" style="margin-top:1rem" data-split>Emlakta<br><em>butik</em> yaklaşım.</h2>
+          <p class="lead" data-reveal>Her mülkü bir hikâye, her müşteriyi bir aile olarak görüyoruz. Az ama doğru portföyle, ilk görüşmeden tapu teslimine kadar her adımda yanınızdayız.</p>
+          <p class="muted" data-reveal style="--d:.1s">Bölge uzmanlığımız, profesyonel fotoğraf ve video çekimlerimiz, şeffaf fiyatlama politikamız ve hukuki süreç desteğimizle alım-satımı stresten arındırıyoruz.</p>
+          <div class="stats" data-stats></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. BÖLGELER -->
+    <section class="regions" id="bolgeler">
+      <div class="regions__pin" data-regions-pin>
+        <div class="regions__sticky">
+          <div class="container section-head" style="margin-bottom:2.5rem">
+            <div>
+              <span class="eyebrow" data-reveal>Bölge Rehberi</span>
+              <h2 class="display h2" data-split>Yaşamak istediğiniz<br><em>semti</em> seçin.</h2>
+            </div>
+            <p class="lead" data-reveal style="max-width:36ch">Her bölgenin ritmini, okulunu, ulaşımını ve yatırım potansiyelini biliyoruz.</p>
+          </div>
+          <div class="regions__track" data-regions></div>
+          <div class="regions__progress"><i data-regions-progress></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HİZMETLER -->
+    <section class="section services" id="hizmetler">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Hizmetlerimiz</span>
+            <h2 class="display h2" data-split>Uçtan uca<br><em>profesyonel</em> destek</h2>
+          </div>
+          <p class="lead" data-reveal style="max-width:38ch">Satıştan kiralamaya, değerlemeden yatırım planlamaya kadar tüm süreç tek çatı altında.</p>
+        </div>
+        <div class="services__list" data-services></div>
+      </div>
+    </section>
+
+    <!-- 7. DEĞERLEME -->
+    <section class="section valuation" id="degerleme">
+      <div class="container">
+        <div class="valuation__box" data-reveal>
+          <div style="position:relative;z-index:2">
+            <span class="eyebrow">Ücretsiz Değerleme</span>
+            <h2 class="display h2" style="margin:1rem 0 1.2rem">Evinizin bugünkü<br><em>değeri</em> ne?</h2>
+            <p class="lead">Üç kısa adımı doldurun; uzmanımız bölge verileri ve emsal satışlarla hazırladığı raporu 48 saat içinde size iletsin.</p>
+          </div>
+          <form class="valuation__form" data-valuation novalidate>
+            <div class="steps-indicator"><i class="is-on"></i><i></i><i></i></div>
+            <div class="vstep is-active" data-vstep="0">
+              <div class="field"><label>Mülk tipi</label><select class="select" name="vtype"><option>Daire</option><option>Villa</option><option>Rezidans</option><option>Müstakil</option></select></div>
+              <div class="field"><label>Bölge</label><select class="select" name="vdistrict" data-district-options></select></div>
+              <div class="vstep__nav"><span></span><button type="button" class="btn btn--sm" data-vnext>Devam <svg><use href="#i-arrow"/></svg></button></div>
+            </div>
+            <div class="vstep" data-vstep="1">
+              <div class="vstep__row">
+                <div class="field"><label>Brüt m²</label><input class="input" name="varea" type="number" min="20" placeholder="Örn. 160" required></div>
+                <div class="field"><label>Oda</label><select class="select" name="vrooms"><option>1+1</option><option>2+1</option><option selected>3+1</option><option>4+1</option><option>5+1 ve üzeri</option></select></div>
+              </div>
+              <div class="field"><label>Bina yaşı</label><select class="select" name="vage"><option>0–5</option><option>6–10</option><option>11–20</option><option>20+</option></select></div>
+              <div class="vstep__nav"><button type="button" class="btn btn--sm btn--ghost" data-vprev>Geri</button><button type="button" class="btn btn--sm" data-vnext>Devam <svg><use href="#i-arrow"/></svg></button></div>
+            </div>
+            <div class="vstep" data-vstep="2">
+              <div class="field"><label>Ad Soyad</label><input class="input" name="vname" required placeholder="Adınız"></div>
+              <div class="field"><label>Telefon</label><input class="input" name="vphone" type="tel" required placeholder="05xx xxx xx xx" data-phone-mask></div>
+              <div class="vstep__nav"><button type="button" class="btn btn--sm btn--ghost" data-vprev>Geri</button><button type="submit" class="btn btn--sm">Rapor İste <svg><use href="#i-arrow"/></svg></button></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. RANDEVU -->
+    <section class="section booking" id="randevu">
+      <div class="container booking__grid">
+        <aside class="booking__aside">
+          <span class="eyebrow" data-reveal>Online Randevu</span>
+          <h2 class="display h2" style="margin-top:1rem" data-split>Size uygun<br>saati <em>seçin.</em></h2>
+          <p class="lead" data-reveal style="margin-top:1.4rem">Ofis görüşmesi ya da yerinde gösterim — telefon trafiğine girmeden, 30 saniyede randevunuzu oluşturun.</p>
+          <div class="booking__perks">
+            <div class="perk" data-reveal><span class="perk__icon"><svg><use href="#i-clock"/></svg></span><div><b>Anında onay</b><span>Seçtiğiniz saat sizin için ayrılır.</span></div></div>
+            <div class="perk" data-reveal style="--d:.1s"><span class="perk__icon"><svg><use href="#i-car"/></svg></span><div><b>Yerinde gösterim</b><span>Danışmanımız mülkte sizi karşılar.</span></div></div>
+            <div class="perk" data-reveal style="--d:.2s"><span class="perk__icon"><svg><use href="#i-shield"/></svg></span><div><b>Ücretsiz & taahhütsüz</b><span>İstediğiniz zaman değiştirebilirsiniz.</span></div></div>
+          </div>
+        </aside>
+
+        <div class="booker" data-booker data-reveal>
+          <div class="booker__head">
+            <div class="booker__steps">
+              <span class="is-on" data-bstep-label="0"><i>1</i><b>Tarih & Saat</b></span>
+              <span data-bstep-label="1"><i>2</i><b>Bilgiler</b></span>
+              <span data-bstep-label="2"><i>3</i><b>Onay</b></span>
+            </div>
+          </div>
+          <div class="booker__body">
+            <!-- Adım 1 -->
+            <div class="booker__pane is-active" data-bpane="0">
+              <div class="field" style="margin-bottom:1.6rem">
+                <label for="b-type">Görüşme türü</label>
+                <select id="b-type" class="select" data-b-listing></select>
+              </div>
+              <div class="booker__label"><span>Tarih</span><span data-b-month></span></div>
+              <div class="days" data-b-days></div>
+              <div class="slots" data-b-slots></div>
+              <div class="booker__foot">
+                <span class="muted" style="font-size:var(--fs-sm)" data-b-hint>Bir gün ve saat seçin</span>
+                <button class="btn" data-b-next disabled>Devam <svg><use href="#i-arrow"/></svg></button>
+              </div>
+            </div>
+            <!-- Adım 2 -->
+            <form class="booker__pane" data-bpane="1" data-b-form novalidate>
+              <div class="booker__summary"><svg><use href="#i-calendar"/></svg><span data-b-summary></span></div>
+              <div class="booker__fields">
+                <div class="field"><label for="b-name">Ad Soyad</label><input id="b-name" class="input" name="name" required placeholder="Adınız Soyadınız"></div>
+                <div class="field"><label for="b-phone">Telefon</label><input id="b-phone" class="input" name="phone" type="tel" required placeholder="05xx xxx xx xx" data-phone-mask></div>
+                <div class="field field--full"><label for="b-email">E-posta (isteğe bağlı)</label><input id="b-email" class="input" name="email" type="email" placeholder="ornek@mail.com"></div>
+                <div class="field field--full"><label for="b-note">Not</label><textarea id="b-note" class="textarea" name="note" placeholder="Bütçe, beklenti ya da sorularınız..."></textarea></div>
+              </div>
+              <div class="booker__foot">
+                <button type="button" class="btn btn--ghost" data-b-back><svg style="transform:none"><use href="#i-arrow-left"/></svg> Geri</button>
+                <button type="submit" class="btn">Randevuyu Onayla <svg><use href="#i-check"/></svg></button>
+              </div>
+            </form>
+            <!-- Adım 3 -->
+            <div class="booker__pane" data-bpane="2">
+              <div class="success">
+                <svg class="success__check" viewBox="0 0 92 92"><circle cx="46" cy="46" r="44"/><path d="M29 47l11 11 23-24"/></svg>
+                <h3 class="h3">Randevunuz oluşturuldu!</h3>
+                <p data-b-success-text></p>
+                <div class="success__code" data-b-code></div><br>
+                <button class="btn btn--ghost" data-b-reset>Yeni randevu oluştur</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. KREDİ -->
+    <section class="section mortgage" id="kredi" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Kredi Hesaplayıcı</span>
+            <h2 class="display h2" data-split>Aylık ödemenizi<br><em>şimdi</em> görün.</h2>
+          </div>
+          <p class="lead" data-reveal style="max-width:36ch">Bütçenizi netleştirin, hayalinizdeki eve bir adım daha yaklaşın.</p>
+        </div>
+        <div class="mortgage__box" data-mortgage data-reveal>
+          <div class="mortgage__inputs">
+            <div class="mrow"><div class="mrow__top"><label for="m-price">Konut fiyatı</label><output data-m-out="price"></output></div><input id="m-price" class="range" type="range" min="2000000" max="80000000" step="250000" value="15000000" data-m="price"></div>
+            <div class="mrow"><div class="mrow__top"><label for="m-down">Peşinat oranı</label><output data-m-out="down"></output></div><input id="m-down" class="range" type="range" min="10" max="90" step="5" value="30" data-m="down"></div>
+            <div class="mrow"><div class="mrow__top"><label for="m-term">Vade</label><output data-m-out="term"></output></div><input id="m-term" class="range" type="range" min="12" max="180" step="12" value="120" data-m="term"></div>
+            <div class="mrow"><div class="mrow__top"><label for="m-rate">Aylık faiz</label><output data-m-out="rate"></output></div><input id="m-rate" class="range" type="range" min="1" max="4.5" step="0.01" value="2.79" data-m="rate"></div>
+          </div>
+          <div class="mortgage__result">
+            <small>Tahmini aylık taksit</small>
+            <div class="mortgage__monthly" data-m-res="monthly">—</div>
+            <div class="mortgage__lines">
+              <div><span>Kredi tutarı</span><b data-m-res="loan">—</b></div>
+              <div><span>Peşinat</span><b data-m-res="downAmt">—</b></div>
+              <div><span>Toplam geri ödeme</span><b data-m-res="total">—</b></div>
+            </div>
+            <p class="mortgage__note">* Hesaplama bilgi amaçlıdır; BSMV, KKDF ve masraflar dahil değildir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. EKİP -->
+    <section class="section team" id="ekip" style="padding-top:0">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Ekibimiz</span>
+            <h2 class="display h2" data-split>Sizi tanıyan<br><em>danışmanlar</em></h2>
+          </div>
+        </div>
+        <div class="team__grid" data-team></div>
+      </div>
+    </section>
+
+    <!-- 11. YORUMLAR -->
+    <section class="section testimonials">
+      <div class="container quote" data-quotes>
+        <div class="quote__mark">“</div>
+        <div class="quote__stage" data-quote-stage></div>
+        <div class="quote__nav">
+          <button data-quote-prev aria-label="Önceki yorum"><svg><use href="#i-arrow-left"/></svg></button>
+          <button data-quote-next aria-label="Sonraki yorum"><svg><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. İLETİŞİM -->
+    <section class="section contact" id="iletisim">
+      <div class="container contact__grid">
+        <div>
+          <span class="eyebrow" data-reveal>İletişim</span>
+          <h2 class="display h2" style="margin-top:1rem" data-split>Bir kahveye<br><em>bekleriz.</em></h2>
+          <ul class="contact__list">
+            <li data-reveal><span class="perk__icon"><svg><use href="#i-pin"/></svg></span><div><small>Ofis</small><b data-address></b></div></li>
+            <li data-reveal style="--d:.1s"><span class="perk__icon"><svg><use href="#i-phone"/></svg></span><div><small>Telefon</small><b><a data-phone-link data-phone href="#"></a></b></div></li>
+            <li data-reveal style="--d:.2s"><span class="perk__icon"><svg><use href="#i-mail"/></svg></span><div><small>E-posta</small><b><a data-email-link data-email href="#"></a></b></div></li>
+            <li data-reveal style="--d:.3s"><span class="perk__icon"><svg><use href="#i-clock"/></svg></span><div><small>Çalışma saatleri</small><b data-hours></b></div></li>
+          </ul>
+        </div>
+        <div class="contact__map" data-reveal="clip"><iframe data-map title="Ofis konumu" loading="lazy"></iframe></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cta">
+        <h2 class="display h2">Yeni adresiniz<br>bir <em>randevu</em> uzağınızda.</h2>
+        <a href="#randevu" class="btn btn--light">Hemen Randevu Al <svg><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <a href="#top" class="logo"><svg class="logo__mark"><use href="#i-logo"/></svg><span class="logo__text"><span class="logo__name" data-brand-name>Velora</span><span class="logo__suffix" data-brand-suffix>Gayrimenkul</span></span></a>
+          <p style="margin-top:1.2rem;max-width:32ch;font-size:var(--fs-sm)">İstanbul'un seçkin bölgelerinde butik gayrimenkul danışmanlığı.</p>
+        </div>
+        <div><h4>Keşfet</h4><ul><li><a href="#portfoy">Portföy</a></li><li><a href="#bolgeler">Bölgeler</a></li><li><a href="#hizmetler">Hizmetler</a></li><li><a href="#ekip">Ekibimiz</a></li></ul></div>
+        <div><h4>Araçlar</h4><ul><li><a href="#randevu">Online Randevu</a></li><li><a href="#degerleme">Ücretsiz Değerleme</a></li><li><a href="#kredi">Kredi Hesaplayıcı</a></li><li><a href="panel.html">Danışman Paneli</a></li></ul></div>
+        <div><h4>Takip Edin</h4><ul><li><a href="#" data-social="instagram">Instagram</a></li><li><a href="#" data-social="linkedin">LinkedIn</a></li><li><a href="#" data-social="youtube">YouTube</a></li></ul></div>
+      </div>
+      <div class="footer__giant" data-brand-name>Velora</div>
+      <div class="footer__bottom">
+        <span>© <span data-year></span> <span data-brand-name>Velora</span> Gayrimenkul. Tüm hakları saklıdır.</span>
+        <span>KVKK Aydınlatma Metni · Çerez Politikası</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- İlan detay modalı -->
+  <div class="modal" data-modal aria-hidden="true">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-label="İlan detayı">
+      <button class="modal__close" data-modal-close aria-label="Kapat"><svg><use href="#i-close"/></svg></button>
+      <div data-modal-body></div>
+    </div>
+  </div>
+
+  <!-- Yüzen aksiyonlar -->
+  <div class="float-actions">
+    <button class="fab fab--top" data-to-top aria-label="Yukarı çık"><svg><use href="#i-up"/></svg></button>
+    <a class="fab fab--wa" data-whatsapp target="_blank" rel="noopener" aria-label="WhatsApp ile yazın"><svg><use href="#i-whatsapp"/></svg></a>
+  </div>
+
+  <div class="cursor" data-cursor><div class="cursor__label">İncele</div></div>
+  <div class="toast-wrap" data-toasts></div>
+
+  <!-- Betikler: config → veri → çekirdek → bileşenler → başlatıcı -->
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data/listings.js"></script>
+  <script src="assets/js/data/content.js"></script>
+  <script src="assets/js/core/utils.js"></script>
+  <script src="assets/js/core/store.js"></script>
+  <script src="assets/js/core/motion.js"></script>
+  <script src="assets/js/components/ui.js"></script>
+  <script src="assets/js/components/hero.js"></script>
+  <script src="assets/js/components/gallery.js"></script>
+  <script src="assets/js/components/listings.js"></script>
+  <script src="assets/js/components/sections.js"></script>
+  <script src="assets/js/components/booking.js"></script>
+  <script src="assets/js/components/valuation.js"></script>
+  <script src="assets/js/components/mortgage.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

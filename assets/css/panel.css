@@ -1,0 +1,49 @@
+/* Danışman paneli */
+.panel { display: grid; grid-template-columns: 260px 1fr; min-height: 100vh; }
+.panel__side { background: var(--c-primary); color: var(--c-primary-ink); padding: 2rem 1.5rem; display: flex; flex-direction: column; gap: 2.5rem; position: sticky; top: 0; height: 100vh; }
+.panel__side .logo__mark, .panel__side .logo__suffix { color: var(--c-accent-2); }
+.panel__nav { display: grid; gap: 0.3rem; }
+.panel__nav button { text-align: left; padding: 0.8rem 1rem; border-radius: 12px; font-weight: 700; font-size: var(--fs-sm); color: rgba(244,239,230,0.7); transition: background 0.3s, color 0.3s; }
+.panel__nav button:hover { color: var(--c-primary-ink); }
+.panel__nav button.is-active { background: rgba(255,255,255,0.08); color: var(--c-primary-ink); }
+.panel__back { margin-top: auto; display: flex; align-items: center; gap: 0.5rem; font-size: var(--fs-sm); font-weight: 700; color: var(--c-accent-2); }
+.panel__back svg { width: 16px; height: 16px; }
+
+.panel__main { padding: clamp(1.5rem, 4vw, 3rem); }
+.panel__head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; flex-wrap: wrap; margin-bottom: 2rem; }
+.panel__head h1 { font-size: clamp(2rem, 4vw, 3rem); margin-top: 0.6rem; }
+
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.6rem; }
+.kpi { background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--r-md); padding: 1.3rem; animation: toast-in 0.6s var(--ease-out) both; }
+.kpi small { font-size: var(--fs-xs); font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--c-ink-3); }
+.kpi b { display: block; font-family: var(--f-display); font-weight: 400; font-size: 2.4rem; line-height: 1.2; color: var(--c-primary); }
+
+.panel__card { background: var(--c-surface); border: 1px solid var(--c-line); border-radius: var(--r-lg); overflow: hidden; }
+.row { display: grid; grid-template-columns: 130px 1.2fr 1.6fr 120px 190px; gap: 1rem; align-items: center; padding: 1.1rem 1.4rem; border-bottom: 1px solid var(--c-line); font-size: var(--fs-sm); animation: toast-in 0.5s var(--ease-out) both; }
+.row:last-child { border-bottom: 0; }
+.row--head { font-size: var(--fs-xs); font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--c-ink-3); background: var(--c-bg); animation: none; }
+.row b { display: block; }
+.row .muted { font-size: var(--fs-xs); }
+.when b { font-family: var(--f-display); font-weight: 400; font-size: 1.2rem; }
+.status { display: inline-flex; height: 28px; align-items: center; padding: 0 0.8rem; border-radius: 999px; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+.status--bekliyor { background: var(--c-accent-soft); color: #8a6a3a; }
+.status--onaylandi { background: #dcefe4; color: var(--c-success); }
+.status--iptal { background: #f5e0da; color: var(--c-danger); }
+.row__actions { display: flex; gap: 0.4rem; justify-content: flex-end; }
+.row__actions button { height: 36px; padding: 0 0.8rem; border-radius: 10px; border: 1px solid var(--c-line); font-size: var(--fs-xs); font-weight: 800; display: inline-flex; align-items: center; gap: 0.3rem; transition: all 0.25s; }
+.row__actions button svg { width: 14px; height: 14px; }
+.row__actions [data-act="onaylandi"]:hover { background: var(--c-success); color: #fff; border-color: var(--c-success); }
+.row__actions [data-act="iptal"]:hover { background: var(--c-danger); color: #fff; border-color: var(--c-danger); }
+.empty { padding: 4rem 2rem; text-align: center; color: var(--c-ink-2); }
+.empty svg { width: 40px; height: 40px; color: var(--c-accent); margin: 0 auto 1rem; display: block; }
+
+@media (max-width: 960px) {
+  .panel { grid-template-columns: 1fr; }
+  .panel__side { position: static; height: auto; flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; }
+  .panel__nav { grid-auto-flow: column; }
+  .panel__back { margin-top: 0; }
+  .kpis { grid-template-columns: repeat(2, 1fr); }
+  .row { grid-template-columns: 1fr 1fr; }
+  .row--head { display: none; }
+  .row__actions { grid-column: 1 / -1; justify-content: flex-start; }
+}
