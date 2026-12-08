@@ -222,6 +222,20 @@
       </div>
     </section>
 
+    <!-- 6b. FOTOĞRAF BANDI -->
+    <section class="band" aria-label="Davet">
+      <div class="band__media media"><img data-img="1600607687939-ce8a6c25118c" data-parallax="0.14" alt=""></div>
+      <div class="container band__inner">
+        <span class="eyebrow" data-reveal>Size özel arama</span>
+        <h2 class="display h2" data-split>Hayalinizdeki evi<br><em>birlikte</em> bulalım.</h2>
+        <p class="lead" data-reveal style="--d:.2s">Portföyümüzde olmayan mülkleri bile, ağımız sayesinde ilanlara düşmeden önce size ulaştırıyoruz.</p>
+        <div class="band__cta" data-reveal style="--d:.3s">
+          <a href="#randevu" class="btn btn--light">Danışmanla Görüş <svg><use href="#i-arrow"/></svg></a>
+          <a class="band__phone" data-phone-link href="#"><svg><use href="#i-phone"/></svg><span data-phone></span></a>
+        </div>
+      </div>
+    </section>
+
     <!-- 7. DEĞERLEME -->
     <section class="section valuation" id="degerleme">
       <div class="container">
@@ -257,7 +271,8 @@
     </section>
 
     <!-- 8. RANDEVU -->
-    <section class="section booking" id="randevu">
+    <section class="section booking booking--dark" id="randevu">
+      <span class="booking__arch booking__arch--a" aria-hidden="true"></span><span class="booking__arch booking__arch--b" aria-hidden="true"></span>
       <div class="container booking__grid">
         <aside class="booking__aside">
           <span class="eyebrow" data-reveal>Online Randevu</span>
@@ -323,7 +338,7 @@
     </section>
 
     <!-- 9. KREDİ -->
-    <section class="section mortgage" id="kredi" style="padding-top:0">
+    <section class="section mortgage" id="kredi">
       <div class="container">
         <div class="section-head">
           <div>
@@ -435,6 +450,7 @@
     <a class="fab fab--wa" data-whatsapp target="_blank" rel="noopener" aria-label="WhatsApp ile yazın"><svg><use href="#i-whatsapp"/></svg></a>
   </div>
 
+  <div class="service-preview" data-service-preview aria-hidden="true"><div class="service-preview__inner"></div></div>
   <div class="cursor" data-cursor><div class="cursor__label">İncele</div></div>
   <div class="toast-wrap" data-toasts></div>
 
@@ -446,6 +462,7 @@
   <script src="assets/js/core/store.js"></script>
   <script src="assets/js/core/motion.js"></script>
   <script src="assets/js/components/ui.js"></script>
+  <script src="assets/js/components/select.js"></script>
   <script src="assets/js/components/hero.js"></script>
   <script src="assets/js/components/gallery.js"></script>
   <script src="assets/js/components/listings.js"></script>

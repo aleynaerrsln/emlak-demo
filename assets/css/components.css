@@ -264,3 +264,50 @@
 }
 .cursor.is-active .cursor__label { transform: scale(1); }
 @media (hover: none) { .cursor { display: none; } }
+
+/* ---------- Özel açılır liste ---------- */
+.dd { position: relative; }
+.dd__native { position: absolute !important; inset: 0; opacity: 0; pointer-events: none; }
+.dd__trigger { display: flex; align-items: center; text-align: left; cursor: pointer; }
+.dd__value { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dd__trigger.select { background-image: none; position: relative; }
+.dd__trigger.select::after {
+  content: ""; position: absolute; right: 1rem; top: 50%; width: 8px; height: 8px; margin-top: -6px;
+  border-right: 1.6px solid var(--c-ink-3); border-bottom: 1.6px solid var(--c-ink-3);
+  transform: rotate(45deg); transition: transform 0.35s var(--ease-out), border-color 0.25s, margin 0.35s var(--ease-out);
+}
+.dd.is-open .dd__trigger.select::after { transform: rotate(-135deg); margin-top: -2px; border-color: var(--c-accent); }
+.dd.is-open .dd__trigger.select { border-color: var(--c-accent); box-shadow: 0 0 0 4px rgba(176, 138, 82, 0.15); }
+.search .dd__trigger.select::after { right: 0.3rem; }
+.search .dd.is-open .dd__trigger.select { box-shadow: none; }
+
+.dd__panel {
+  position: fixed; z-index: 110; overflow-y: auto; overscroll-behavior: contain;
+  padding: 6px; border-radius: 16px;
+  background: rgba(255, 253, 249, 0.97); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--c-line); box-shadow: 0 24px 60px -20px rgba(21, 36, 31, 0.35), 0 4px 12px rgba(21, 36, 31, 0.06);
+  opacity: 0; visibility: hidden; transform: translateY(-8px) scale(0.97); transform-origin: top center;
+  transition: opacity 0.22s, transform 0.35s var(--ease-out), visibility 0s 0.35s;
+  scrollbar-width: thin; scrollbar-color: var(--c-line-2) transparent;
+}
+.dd__panel.is-up { transform: translateY(8px) scale(0.97); transform-origin: bottom center; }
+.dd__panel.is-open { opacity: 1; visibility: visible; transform: none; transition: opacity 0.22s, transform 0.35s var(--ease-out); }
+.dd__opt {
+  display: flex; align-items: center; justify-content: space-between; gap: 0.8rem;
+  min-height: 44px; padding: 0.55rem 0.9rem; border-radius: 10px; cursor: pointer;
+  font-size: var(--fs-sm); font-weight: 600; color: var(--c-ink-2);
+  transition: background 0.18s, color 0.18s;
+}
+.dd__opt svg { width: 16px; height: 16px; flex: none; color: var(--c-accent); opacity: 0; transform: scale(0.6); transition: opacity 0.2s, transform 0.3s var(--ease-out); }
+.dd__opt.is-active { background: var(--c-bg); color: var(--c-ink); }
+.dd__opt.is-selected { color: var(--c-primary); font-weight: 800; }
+.dd__opt.is-selected svg { opacity: 1; transform: none; }
+.dd__panel.is-open .dd__opt { animation: dd-in 0.35s var(--ease-out) both; }
+.dd__panel.is-open .dd__opt:nth-child(2) { animation-delay: 0.02s; }
+.dd__panel.is-open .dd__opt:nth-child(3) { animation-delay: 0.04s; }
+.dd__panel.is-open .dd__opt:nth-child(4) { animation-delay: 0.06s; }
+.dd__panel.is-open .dd__opt:nth-child(5) { animation-delay: 0.08s; }
+.dd__panel.is-open .dd__opt:nth-child(n+6) { animation-delay: 0.1s; }
+.dd__group { padding: 0.8rem 0.9rem 0.35rem; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--c-accent); }
+.dd__group:not(:first-child) { margin-top: 4px; border-top: 1px solid var(--c-line); }
+@keyframes dd-in { from { opacity: 0; transform: translateY(-4px); } }

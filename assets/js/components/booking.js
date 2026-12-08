@@ -88,7 +88,9 @@ App.booking = (() => {
   /** İlan modalından gelindiğinde ilgili ilanı seçili getir */
   const preselect = (id) => {
     state.listing = id;
-    $("[data-b-listing]", root).value = id;
+    const sel = $("[data-b-listing]", root);
+    sel.value = id;
+    sel.dispatchEvent(new Event("change"));
     step(0);
     root.animate([{ boxShadow: "0 0 0 0 rgba(176,138,82,.6)" }, { boxShadow: "0 0 0 14px rgba(176,138,82,0)" }], { duration: 1200, delay: 700 });
   };

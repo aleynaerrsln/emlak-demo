@@ -23,10 +23,10 @@ App.content = {
   ],
 
   services: [
-    { no: "01", title: "Satış Danışmanlığı", text: "Doğru fiyatlama, profesyonel çekim ve hedefli pazarlama ile mülkünüz doğru alıcıyla buluşur." },
-    { no: "02", title: "Kiralama Yönetimi", text: "Kiracı analizi, sözleşme ve teslim süreçleri tek elden; mülkünüz güvence altında." },
-    { no: "03", title: "Ücretsiz Değerleme", text: "Bölge verileri ve emsal satışlarla 48 saat içinde gerçekçi bir değer raporu." },
-    { no: "04", title: "Yatırım Danışmanlığı", text: "Kira getirisi ve değer artışı potansiyeline göre size özel portföy önerileri." },
+    { no: "01", img: "1600596542815-ffad4c1539a9", title: "Satış Danışmanlığı", text: "Doğru fiyatlama, profesyonel çekim ve hedefli pazarlama ile mülkünüz doğru alıcıyla buluşur." },
+    { no: "02", img: "1522708323590-d24dbb6b0267", title: "Kiralama Yönetimi", text: "Kiracı analizi, sözleşme ve teslim süreçleri tek elden; mülkünüz güvence altında." },
+    { no: "03", img: "1600585154340-be6161a56a0c", title: "Ücretsiz Değerleme", text: "Bölge verileri ve emsal satışlarla 48 saat içinde gerçekçi bir değer raporu." },
+    { no: "04", img: "1486406146926-c627a92ad1ab", title: "Yatırım Danışmanlığı", text: "Kira getirisi ve değer artışı potansiyeline göre size özel portföy önerileri." },
   ],
 
   team: [

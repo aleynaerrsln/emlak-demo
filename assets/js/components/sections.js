@@ -31,6 +31,7 @@ App.sections = (() => {
       if (!r) return;
       const sel = $("#s-district");
       sel.value = r.dataset.region;
+      sel.dispatchEvent(new Event("change"));
       $("[data-search]").requestSubmit();
     });
 
@@ -61,13 +62,44 @@ App.sections = (() => {
   const services = () => {
     $("[data-services]").innerHTML = App.content.services
       .map((s, i) => `
-        <a href="#${i === 2 ? "degerleme" : "randevu"}" class="service" data-reveal style="--d:${i * 0.08}s">
+        <a href="#${i === 2 ? "degerleme" : "randevu"}" class="service" data-service="${i}" data-reveal style="--d:${i * 0.08}s">
           <span class="service__no">${s.no}</span>
           <h3 class="service__title">${esc(s.title)}</h3>
           <p class="service__text">${esc(s.text)}</p>
           <span class="service__arrow">${icon("arrow")}</span>
         </a>`)
       .join("");
+    servicePreview();
+  };
+
+  /** Hizmet satırlarında imleci takip eden fotoğraf önizlemesi (yalnızca masaüstü) */
+  const servicePreview = () => {
+    const box = $("[data-service-preview]");
+    if (!box || App.utils.isTouch()) return;
+    const inner = box.firstElementChild;
+    inner.innerHTML = App.content.services.map((s) => `<img src="${App.img(s.img, 700)}" alt="">`).join("");
+    const imgs = [...inner.children];
+    let x = 0, y = 0, cx = 0, cy = 0, active = false;
+
+    const list = $("[data-services]");
+    list.addEventListener("mousemove", (e) => {
+      x = e.clientX; y = e.clientY;
+      if (!active) { cx = x; cy = y; }
+      const row = e.target.closest("[data-service]");
+      if (!row) return;
+      active = true;
+      box.classList.add("is-active");
+      imgs.forEach((im, k) => im.classList.toggle("is-on", k === +row.dataset.service));
+    });
+    list.addEventListener("mouseleave", () => { active = false; box.classList.remove("is-active"); });
+    window.addEventListener("scroll", () => { if (active) { active = false; box.classList.remove("is-active"); } }, { passive: true });
+
+    App.motion.onFrame(() => {
+      const dx = x - cx;
+      cx += dx * 0.14; cy += (y - cy) * 0.14;
+      // Hız kadar hafif eğim: önizleme imleci "sürükleniyor" gibi takip eder
+      box.style.transform = `translate3d(${cx}px, ${cy}px, 0) rotate(${Math.max(-8, Math.min(8, dx * 0.05)).toFixed(2)}deg)`;
+    });
   };
 
   const team = () => {

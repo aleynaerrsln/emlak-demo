@@ -11,6 +11,7 @@
   safe("booking", App.booking.init);
   safe("valuation", App.valuation.init);
   safe("mortgage", App.mortgage.init);
+  safe("select", () => App.select.enhanceAll());
   safe("header", App.ui.header);
   safe("menu", App.ui.mobileMenu);
   safe("motion", App.motion.init);
